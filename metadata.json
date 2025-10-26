@@ -1,0 +1,5 @@
+{
+  "name": "Match Block Game",
+  "description": "A fun and addictive game where you match and clear colorful blocks from the board. Click on groups of two or more adjacent blocks of the same color to score points and make way for new blocks.",
+  "requestFramePermissions": []
+}
